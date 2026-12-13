@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Subject Exam</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">English Subject Assessment</p>
+      <h1>English Exam</h1>
+      <p class="subtitle">Read each question carefully, select one answer, and submit your attempt.</p>
+    </header>
+
+    <main class="card">
+      <form id="exam-form" novalidate>
+        <div class="top-controls">
+          <label class="field" for="student-name">
+            <span>Student Name</span>
+            <input
+              type="text"
+              id="student-name"
+              name="studentName"
+              placeholder="e.g., Hana Bekele"
+              required
+            />
+          </label>
+
+          <label class="field" for="topic-filter">
+            <span>Topic Filter</span>
+            <select id="topic-filter" name="topicFilter">
+              <option value="ALL">All Topics</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="progress-bar">
+          <span id="question-count">0 questions loaded</span>
+          <span id="answered-count">0 answered</span>
+        </div>
+
+        <div id="questions-container" class="questions-list">
+          <p class="status-message">Loading English exam questions...</p>
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="submit-btn" class="btn-primary" disabled>
+            Submit Exam
+          </button>
+          <button type="button" id="reset-btn" class="btn-secondary hidden">
+            Take Another Attempt
+          </button>
+        </div>
+      </form>
+
+      <section id="result-box" class="result-panel hidden" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+  
